@@ -139,3 +139,17 @@ This project is an educational and portfolio application. The model was trained 
 ## Author
 
 Developed as a machine learning and full-stack development portfolio project.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Fraud Detection
+![Fraud Detection](screenshots/fraud-detection.png)
+
+### Transactions
+![Transactions](screenshots/transactions.png)
+
+### Analytics
+![Analytics](screenshots/analytics.png)
