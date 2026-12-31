@@ -150,6 +150,3 @@ Developed as a machine learning and full-stack development portfolio project.
 
 ### Transactions
 ![Transactions](screenshots/transactions.png)
-
-### Analytics
-![Analytics](screenshots/analytics.png)
